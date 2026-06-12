@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Tech World 2025</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Segoe UI', sans-serif; background: #0f0f13; color: #e2e2e8; }
+    nav { display: flex; justify-content: space-between; align-items: center; padding: 1.2rem 2.5rem; border-bottom: 1px solid #1e1e2e; }
+    .logo { font-size: 18px; font-weight: 600; color: #7c6fff; }
+    .hero { text-align: center; padding: 5rem 2rem; max-width: 700px; margin: 0 auto; }
+    .badge { display: inline-block; background: rgba(124,111,255,0.15); color: #9d8fff; border: 1px solid rgba(124,111,255,0.3); font-size: 12px; padding: 4px 16px; border-radius: 20px; margin-bottom: 1.5rem; }
+    h1 { font-size: 48px; font-weight: 700; color: #fff; margin-bottom: 1rem; }
+    h1 span { background: linear-gradient(135deg, #7c6fff, #a78bfa); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+    .hero p { font-size: 16px; color: #8888a0; line-height: 1.7; margin-bottom: 2rem; }
+    .btn { display: inline-block; padding: 12px 28px; background: #7c6fff; color: #fff; border-radius: 8px; text-decoration: none; font-size: 14px; }
+    section { max-width: 1000px; margin: 0 auto; padding: 3rem 2rem; border-top: 1px solid #1e1e2e; }
+    .section-label { font-size: 12px; font-weight: 600; color: #7c6fff; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 0.5rem; }
+    .section-title { font-size: 28px; font-weight: 600; color: #fff; margin-bottom: 2rem; }
+    .cards { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px; }
+    .card { background: #16161f; border: 1px solid #1e1e2e; border-radius: 12px; padding: 1.5rem; }
+    .card-icon { font-size: 24px; margin-bottom: 1rem; }
+    .card h3 { font-size: 15px; font-weight: 600; color: #e2e2e8; margin-bottom: 6px; }
+    .card p { font-size: 13px; color: #70708a; line-height: 1.6; }
+    footer { text-align: center; padding: 2rem; border-top: 1px solid #1e1e2e; font-size: 13px; color: #50506a; }
+    footer span { color: #7c6fff; }
+  </style>
+</head>
+<body>
+  <nav><div class="logo"> TechWorld</div></nav>
+  <div class="hero">
+    <div class="badge">Tecnología · 2025</div>
+    <h1>El futuro del<br><span>desarrollo de software</span></h1>
+    <p>Explora las tendencias y herramientas que están transformando el mundo tech en 2025.</p>
+    <a href="#areas" class="btn">Explorar →</a>
+  </div>
+  <section id="areas">
+    <div class="section-label">Áreas clave</div>
+    <div class="section-title">¿Qué está dominando el sector?</div>
+    <div class="cards">
+      <div class="card"><div class="card-icon">🧠</div><h3>Inteligencia Artificial</h3><p>Modelos de lenguaje y automatización con IA generativa.</p></div>
+      <div class="card"><div class="card-icon">☁️</div><h3>Cloud Computing</h3><p>AWS, Azure y GCP como base de la infraestructura moderna.</p></div>
+      <div class="card"><div class="card-icon">🔒</div><h3>Ciberseguridad</h3><p>Protección de datos y auditorías de sistemas críticos.</p></div>
+      <div class="card"><div class="card-icon">⚙️</div><h3>DevOps & CI/CD</h3><p>Automatización de pipelines y contenedores con Docker.</p></div>
+    </div>
+  </section>
+  <footer>Hecho por <span>Jhostin Raposo</span> · ITLA 2025 · 1er Parcial</footer>
+</body>
+</html>
